@@ -1,0 +1,5 @@
+#!/bin/bash
+
+# libctranslate2.so.4
+export LD_LIBRARY_PATH=/o/CTranslate2-rocm/venv/lib:$LD_LIBRARY_PATH
+uv run python faster_whisper_bench.py

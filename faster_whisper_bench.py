@@ -1,0 +1,1 @@
+/home/scottt/w/CTranslate2-rocm/faster_whisper_bench.py

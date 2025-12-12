@@ -1,0 +1,19 @@
+[project]
+name = "ctranslate2-verify"
+version = "0.1.0"
+description = "Verify the CTranslate2 is working correctly on your hardware"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+ "ctranslate2",
+ "faster-whisper==1.0.3",
+ "requests>=2.32.5",
+]
+
+[tool.uv]
+override-dependencies = [
+	"av==16.0.1"
+]
+
+[tool.uv.sources]
+ctranslate2 = { path = "/var/home/scottt/w/CTranslate2-rocm/python/dist/ctranslate2-4.1.0-cp313-cp313-linux_x86_64.whl" }
